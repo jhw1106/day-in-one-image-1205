@@ -58,6 +58,17 @@
 // that stay legible at 300px across. The extra height is paid for by
 // trimming 1-2px of padding and margins around the masthead, numbers bar,
 // lead, mid-section, stories and footer — no text or type size changes.
+// v5 keeps all 28 stories, figures, order and wording exactly as v4 and
+// changes only the data emphasis: the numbers bar and the DATE CHECK box
+// are now the third-strongest visual after the lead scene and the map.
+// The numbers-bar figures grow 15px to 19px (font-weight 900) with
+// clearer 9px labels and taller cells; the DATE CHECK box gets a 3px
+// red border (was 1.5px), a stronger tint (#f7dcc8), a 12px title (was
+// 10px) and 10px body text (was 9.5px). The extra height is paid for by
+// 1-2px trims to the masthead, lead, mid-section, stories and footer
+// padding and margins, plus dropping the 1px gap above each story deck
+// — no other text or type size changes, and the footer still ends
+// inside the 1024px page (bottom 1007.8px).
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
