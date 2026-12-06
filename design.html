@@ -13,40 +13,43 @@
     padding: 12px 16px 10px; overflow: hidden;
   }
   /* ---------- masthead ---------- */
-  .mast { border-top: 5px solid #191713; border-bottom: 2px solid #191713;
-    padding: 6px 0 5px; text-align: center; }
-  .mast h1 { font-size: 36px; letter-spacing: 2px; line-height: 1; font-weight: 900; }
-  .mast .dateline { font-size: 12.5px; letter-spacing: 3px; margin-top: 3px; font-weight: 700; }
-  .mast .tagline { font-size: 10.5px; font-style: italic; margin-top: 2px; color: #44403a; }
+  .mast { border-top: 6px solid #191713; border-bottom: 2px solid #191713;
+    padding: 5px 0 4px; text-align: center; }
+  .mast h1 { font-size: 40px; letter-spacing: 3px; line-height: 1; font-weight: 900; }
+  .mast .dateline { font-size: 12.5px; letter-spacing: 3px; margin-top: 2px; font-weight: 700; }
+  .mast .tagline { font-size: 10.5px; font-style: italic; margin-top: 1px; color: #44403a; }
   /* ---------- numbers bar ---------- */
-  .nums { display: flex; background: #191713; color: #f6f1e5; margin-top: 7px; }
-  .nums div { flex: 1; text-align: center; padding: 3px 4px; border-left: 1px solid #55504a; }
+  .nums { display: flex; background: #191713; color: #f6f1e5; margin-top: 8px; }
+  .nums div { flex: 1; text-align: center; padding: 4px 4px; border-left: 1px solid #55504a; }
   .nums div:first-child { border-left: none; }
   .nums b { display: block; font-size: 15px; line-height: 1.05; }
   .nums span { font-size: 8px; letter-spacing: .6px; text-transform: uppercase; color: #ddd6c6; }
   /* ---------- lead ---------- */
   .lead { display: flex; gap: 12px; margin-top: 8px; border-bottom: 2px solid #191713; padding-bottom: 7px; }
-  .lead-text { width: 545px; }
+  .lead-text { width: 515px; }
   .kicker { font-size: 10px; letter-spacing: 2px; font-weight: 700; color: #a31621; text-transform: uppercase; }
-  .lead-text h2 { font-size: 20px; line-height: 1.08; font-weight: 900; margin: 2px 0 3px; }
+  .lead-text h2 { font-size: 21px; line-height: 1.08; font-weight: 900; margin: 2px 0 3px; }
   .lead-text p { font-size: 11px; line-height: 1.25; }
   .lead-text p + p { margin-top: 3px; }
   .lead-text .src { font-size: 9px; color: #55504a; font-style: italic; }
-  .lead-art { width: 435px; }
-  .lead-art svg { display: block; width: 435px; height: 154px; }
+  .lead-art { width: 465px; }
+  .lead-art svg { display: block; width: 465px; height: 168px; }
   .lead-art figcaption { font-size: 8.5px; font-style: italic; color: #55504a; margin-top: 2px; }
   /* ---------- map + timeline ---------- */
-  .mid { display: flex; gap: 12px; margin-top: 7px; border-bottom: 2px solid #191713; padding-bottom: 6px; }
+  .mid { display: flex; gap: 12px; margin-top: 6px; border-bottom: 2px solid #191713; padding-bottom: 5px; }
   .mapbox { width: 600px; }
   .mapbox h3, .timebox h3 { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 2px; }
-  .mapbox svg { display: block; width: 600px; height: 98px; }
+  .mapbox svg { display: block; width: 600px; height: 78px; }
   .mapkey { font-size: 8.5px; color: #44403a; margin-top: 1px; line-height: 1.35; }
   .timebox { width: 380px; }
   .timebox table { width: 100%; border-collapse: collapse; font-size: 10px; }
-  .timebox td { padding: 1.8px 0; border-top: 1px solid #d8d0bd; vertical-align: top; line-height: 1.2; }
+  .timebox td { padding: 1.2px 0; border-top: 1px solid #d8d0bd; vertical-align: top; line-height: 1.2; }
   .timebox td.t { width: 62px; font-weight: 700; white-space: nowrap; }
   /* ---------- stories ---------- */
-  .stories { display: flex; gap: 14px; margin-top: 7px; }
+  .stories { display: flex; gap: 14px; margin-top: 6px;
+    background-image: linear-gradient(#8a8172, #8a8172), linear-gradient(#8a8172, #8a8172);
+    background-size: 2px 100%, 2px 100%;
+    background-position: 327px 0, 663px 0; background-repeat: no-repeat; }
   .col { flex: 1; }
   .story { border-top: 1px solid #b9b09a; padding: 1px 0 1px; }
   .story:first-child { border-top: none; padding-top: 0; }
@@ -58,8 +61,8 @@
   .story .src { font-size: 8.5px; color: #55504a; font-style: italic; margin-top: 1px; }
   .story svg.scene { display: block; width: 100%; height: 18px; margin: 1px 0 1px; }
   /* ---------- footer ---------- */
-  .foot { display: flex; gap: 12px; margin-top: 7px; border-top: 2px solid #191713; padding-top: 6px; }
-  .datecheck { width: 470px; background: #f3e2d3; border: 1.5px solid #a31621; padding: 5px 10px; }
+  .foot { display: flex; gap: 12px; margin-top: 8px; border-top: 2px solid #191713; padding-top: 6px; }
+  .datecheck { width: 470px; background: #f3e2d3; border: 1.5px solid #a31621; padding: 5px 12px; }
   .datecheck h3 { font-size: 10px; letter-spacing: 2px; color: #a31621; text-transform: uppercase; }
   .datecheck p { font-size: 9.5px; line-height: 1.3; margin-top: 2px; }
   .credits { flex: 1; font-size: 9.5px; line-height: 1.4; color: #44403a; }
@@ -95,39 +98,78 @@
       <p class="src">Sources: Reuters, Associated Press, CNN, Government of Pakistan &mdash; 5 Dec 2026</p>
     </div>
     <div class="lead-art">
-      <svg viewBox="0 0 435 168" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="435" height="168" fill="#1c1a24"/>
-        <circle cx="392" cy="24" r="15" fill="#f2e3b3"/>
-        <path d="M0 118 L70 88 L150 112 L230 92 L310 112 L380 96 L435 110 L435 168 L0 168 Z" fill="#241f2e"/>
-        <path d="M0 132 L435 132 L435 168 L0 168 Z" fill="#3a2f22"/>
-        <!-- searchlight beams -->
-        <polygon points="120,132 96,40 104,40" fill="#f6e27a" opacity=".35"/>
-        <polygon points="300,132 330,52 338,52" fill="#f6e27a" opacity=".35"/>
-        <!-- mine headframe -->
-        <g stroke="#d8d2c2" stroke-width="3" fill="none">
-          <line x1="180" y1="132" x2="205" y2="60"/><line x1="230" y1="132" x2="205" y2="60"/>
-          <line x1="190" y1="100" x2="220" y2="100"/><line x1="196" y1="82" x2="214" y2="82"/>
-          <line x1="180" y1="132" x2="230" y2="132"/>
+      <svg viewBox="0 0 465 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="465" height="180" fill="#1c1a24"/>
+        <!-- stars -->
+        <g fill="#f6f1e5">
+          <circle cx="30" cy="14" r="1.2"/><circle cx="80" cy="26" r="1"/><circle cx="140" cy="10" r="1.2"/>
+          <circle cx="210" cy="18" r="1"/><circle cx="260" cy="8" r="1.2"/><circle cx="330" cy="20" r="1"/>
+          <circle cx="380" cy="10" r="1.2"/><circle cx="430" cy="28" r="1"/><circle cx="180" cy="30" r="1"/>
+          <circle cx="55" cy="40" r="1"/><circle cx="300" cy="34" r="1"/><circle cx="445" cy="12" r="1.2"/>
         </g>
-        <rect x="196" y="52" width="18" height="10" fill="#d8d2c2"/>
-        <!-- camp buildings -->
+        <circle cx="420" cy="26" r="16" fill="#f2e3b3"/>
+        <circle cx="414" cy="22" r="4" fill="#e2d09a"/><circle cx="426" cy="30" r="3" fill="#e2d09a"/>
+        <!-- far ridge -->
+        <path d="M0 118 L60 92 L120 110 L190 88 L260 108 L330 90 L400 106 L465 94 L465 180 L0 180 Z" fill="#241f2e"/>
+        <!-- near ridge -->
+        <path d="M0 132 L90 120 L170 134 L250 122 L340 136 L465 124 L465 180 L0 180 Z" fill="#2e2636"/>
+        <!-- ground -->
+        <path d="M0 146 L465 146 L465 180 L0 180 Z" fill="#3a2f22"/>
+        <!-- searchlight beams -->
+        <polygon points="110,146 82,44 92,44" fill="#f6e27a" opacity=".35"/>
+        <polygon points="250,146 284,56 294,56" fill="#f6e27a" opacity=".35"/>
+        <polygon points="380,146 402,66 410,66" fill="#f6e27a" opacity=".28"/>
+        <!-- searchlight posts -->
+        <g stroke="#d8d2c2" stroke-width="2.5" fill="none">
+          <line x1="108" y1="146" x2="88" y2="120"/><line x1="112" y1="146" x2="96" y2="120"/>
+          <line x1="288" y1="146" x2="300" y2="122"/><line x1="292" y1="146" x2="306" y2="122"/>
+        </g>
+        <!-- mine headframe, larger and braced -->
+        <g stroke="#d8d2c2" stroke-width="3.5" fill="none">
+          <line x1="192" y1="146" x2="222" y2="58"/><line x1="252" y1="146" x2="222" y2="58"/>
+          <line x1="202" y1="112" x2="242" y2="112"/><line x1="208" y1="88" x2="236" y2="88"/>
+          <line x1="192" y1="146" x2="252" y2="146"/>
+          <line x1="202" y1="112" x2="236" y2="88"/><line x1="242" y1="112" x2="208" y2="88"/>
+        </g>
+        <rect x="210" y="48" width="24" height="12" fill="#d8d2c2"/>
+        <line x1="222" y1="60" x2="222" y2="146" stroke="#d8d2c2" stroke-width="2"/>
+        <!-- camp buildings, lit windows -->
         <g fill="#55504a">
-          <rect x="40" y="112" width="46" height="20"/><rect x="96" y="118" width="34" height="14"/>
-          <rect x="330" y="114" width="52" height="18"/>
+          <rect x="28" y="124" width="52" height="22"/><rect x="92" y="130" width="38" height="16"/>
+          <rect x="330" y="126" width="56" height="20"/><rect x="398" y="132" width="40" height="14"/>
         </g>
         <g fill="#e8a13a">
-          <rect x="48" y="117" width="7" height="6"/><rect x="62" y="117" width="7" height="6"/>
-          <rect x="104" y="122" width="6" height="5"/><rect x="340" y="119" width="7" height="6"/>
+          <rect x="38" y="129" width="8" height="7"/><rect x="54" y="129" width="8" height="7"/>
+          <rect x="100" y="134" width="7" height="6"/><rect x="114" y="134" width="7" height="6"/>
+          <rect x="340" y="131" width="8" height="7"/><rect x="356" y="131" width="8" height="7"/>
+          <rect x="408" y="136" width="7" height="6"/><rect x="422" y="136" width="7" height="6"/>
         </g>
-        <!-- helicopter -->
+        <!-- convoy on the track -->
         <g>
-          <ellipse cx="330" cy="58" rx="20" ry="6" fill="#7a828c"/>
-          <line x1="306" y1="56" x2="352" y2="56" stroke="#7a828c" stroke-width="2"/>
-          <line x1="348" y1="58" x2="362" y2="52" stroke="#7a828c" stroke-width="2"/>
-          <circle cx="330" cy="66" r="3" fill="#a31621"/>
+          <rect x="140" y="156" width="34" height="12" fill="#191713"/>
+          <circle cx="148" cy="168" r="3.5" fill="#0e0d12"/><circle cx="166" cy="168" r="3.5" fill="#0e0d12"/>
+          <circle cx="176" cy="162" r="2.5" fill="#f6e27a"/>
+          <rect x="186" y="156" width="34" height="12" fill="#191713"/>
+          <circle cx="194" cy="168" r="3.5" fill="#0e0d12"/><circle cx="212" cy="168" r="3.5" fill="#0e0d12"/>
+          <circle cx="222" cy="162" r="2.5" fill="#f6e27a"/>
         </g>
-        <text x="8" y="20" font-size="11" fill="#f6f1e5" font-family="Georgia" font-weight="bold">REKO DIQ — NIGHT SIEGE</text>
-        <text x="8" y="158" font-size="9" fill="#cfe0ea" font-family="Georgia">8 hostages executed · 7 gunmen killed · 1,251 evacuated</text>
+        <!-- soldiers moving in, silhouettes -->
+        <g fill="#0e0d12">
+          <circle cx="300" cy="152" r="3"/><rect x="297" y="155" width="6" height="10"/>
+          <circle cx="316" cy="154" r="3"/><rect x="313" y="157" width="6" height="10"/>
+          <circle cx="60" cy="154" r="3"/><rect x="57" y="157" width="6" height="10"/>
+        </g>
+        <!-- helicopter with rotor arc -->
+        <g>
+          <ellipse cx="356" cy="52" rx="26" ry="3" fill="#9aa2ac" opacity=".8"/>
+          <ellipse cx="356" cy="62" rx="22" ry="7" fill="#7a828c"/>
+          <line x1="330" y1="60" x2="384" y2="60" stroke="#7a828c" stroke-width="2.5"/>
+          <line x1="376" y1="62" x2="394" y2="54" stroke="#7a828c" stroke-width="2.5"/>
+          <circle cx="356" cy="71" r="3.5" fill="#a31621"/>
+          <polygon points="356,62 344,78 350,78" fill="#f6e27a" opacity=".5"/>
+        </g>
+        <text x="10" y="22" font-size="12" fill="#f6f1e5" font-family="Georgia" font-weight="bold">REKO DIQ — NIGHT SIEGE</text>
+        <text x="10" y="172" font-size="10" fill="#cfe0ea" font-family="Georgia">8 hostages executed · 7 gunmen killed · 1,251 evacuated</text>
       </svg>
       <figcaption>Illustration: the Reko Diq mine camp under searchlights as special forces move in. All events 5 December 2026.</figcaption>
     </div>

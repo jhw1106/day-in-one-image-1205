@@ -43,7 +43,12 @@
 // (29 Nov), Ethiopia's constitutional change and Cognition's $3bn round
 // (3 Dec), US jobs -6,000, Nvidia's delayed 10-Q, Bolton jailed, the
 // Sarov blast and Papua's 62 dead (4 Dec), and lenacapavir's arrival in
-// Zambia (25 Nov).
+// Zambia (25 Nov). v3 keeps all 28 stories, figures, order and wording
+// exactly as v2 and changes only the visuals: a larger, more detailed
+// Reko Diq lead scene (now the biggest drawn element on the page), a
+// bolder masthead and lead headline, stronger rules between the three
+// story columns, and more breathing room around the numbers bar and the
+// DATE CHECK box; the map is slightly shorter to keep the page at 1024px.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
