@@ -69,6 +69,13 @@
 // padding and margins, plus dropping the 1px gap above each story deck
 // — no other text or type size changes, and the footer still ends
 // inside the 1024px page (bottom 1007.8px).
+// v6 keeps all 28 stories, figures, order and wording exactly as v5 and
+// changes only the story-column legibility, the final revision: the 27
+// column story titles grow 10px to 10.5px, their decks 9.5px to 10px,
+// the source lines 8.5px to 9px and the red number chips 8.5px to 9px
+// (the 15px chip box is unchanged). No padding or margin was trimmed —
+// the taller columns still fit: the footer ends inside the 1024px page
+// (bottom 1013.6px), and every story title and deck stays on one line.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
