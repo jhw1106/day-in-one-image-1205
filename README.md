@@ -9,7 +9,7 @@ news of Saturday 5 December 2026, as a single 1024×1024 PNG.
 
 ## The day
 
-16 dated and sourced stories, 10 regions, 9 drawn scenes — every event of
+28 dated and sourced stories, 10 regions, 9 drawn scenes — every event of
 5 December 2026 only:
 
 - **Lead — Reko Diq, Pakistan:** gunmen of the Balochistan Liberation Front
@@ -29,6 +29,17 @@ news of Saturday 5 December 2026, as a single 1024×1024 PNG.
   Forum; Hegseth presses a $1.5tn Pentagon ask; Waltz named White House
   press secretary; Hezbollah's political campaign; French protests; FT:
   Chinese hackers hit Anthropic and OpenAI systems.
+- The Saudi-led coalition launches a "decisive military response" to Houthi
+  attacks, striking Sanaa; Belgium's PM calls budget talks to avert a
+  government collapse; a tornado outbreak hits the southern Plains.
+- Storms flood 12 displacement camps in Gaza as the WHO says meningitis cases
+  have quadrupled to 570; New Zealand's Labour wins a second recount.
+- The 2026 World Cup draw is made in Washington; Trump says the US is
+  "running Venezuela" and Cuba "will likewise be free"; Guterres tells the
+  Doha Forum the Palestinian question is "at the heart" of the region's
+  problems; Lavrov doubles down on the fake Burnham–Macron transcript.
+- "Elements within the Cuban regime" reached out to the US; a magnitude 5.0
+  quake rattles Los Angeles; China water-cannons a Philippine patrol ship.
 
 A DATE CHECK box names the near-miss stories deliberately excluded: Spain's
 election (29 Nov), Ethiopia's constitutional change and Cognition's $3bn

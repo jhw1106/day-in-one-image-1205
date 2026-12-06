@@ -21,8 +21,9 @@
 // the width and height out of the IHDR chunk, and checks the byte size
 // before writing.
 //
-// The day's news on the page — 16 stories, all verified against Reuters,
-// BBC, AP, CNN, Xinhua, CNSA, US Central Command and UKMTO reporting of
+// The day's news on the page — 28 stories, all verified against Reuters,
+// BBC, AP, CNN, Xinhua, CNSA, US Central Command, UKMTO, FIFA, USGS, the
+// Financial Times, the UN and the Doha Forum's reporting of
 // 5 December 2026: the Reko Diq mine siege in Pakistan (8 hostages
 // executed), the F-16 lost near Hormuz and the friendly-fire probe, 12
 // killed as Russia hit Kyiv and the Kaniv dam, the Fujian tunnel fire
@@ -31,7 +32,13 @@
 // Gambia vote, Tianwen-2's first asteroid sample, the MI6 chief's AI
 // warning at the Doha Forum, Hegseth's $1.5tn ask, Waltz named press
 // secretary, Hezbollah's campaign, French protests, and the FT's report
-// of Chinese hackers inside Anthropic and OpenAI. A DATE CHECK box names
+// of Chinese hackers inside Anthropic and OpenAI — plus, in v2, the
+// Saudi coalition's "decisive" response, Belgium's budget talks, the
+// southern Plains tornado outbreak, the Gaza camp floods and meningitis
+// warning, New Zealand Labour's second recount, the World Cup draw,
+// Trump on Venezuela and Cuba, Guterres and Lavrov at Doha, the Cuban
+// regime's outreach to the US, the Los Angeles quake, and China's
+// water-cannoning of a Philippine ship. A DATE CHECK box names
 // the near-miss stories this page deliberately excludes: Spain's election
 // (29 Nov), Ethiopia's constitutional change and Cognition's $3bn round
 // (3 Dec), US jobs -6,000, Nvidia's delayed 10-Q, Bolton jailed, the
