@@ -49,6 +49,15 @@
 // bolder masthead and lead headline, stronger rules between the three
 // story columns, and more breathing room around the numbers bar and the
 // DATE CHECK box; the map is slightly shorter to keep the page at 1024px.
+// v4 keeps all 28 stories, figures, order and wording exactly as v3 and
+// changes only the map: it is now 600x112 instead of 600x78, the second-
+// strongest visual after the lead scene, with one muted colour per region
+// (Americas steel blue, Europe ochre, Middle East rust, Africa green,
+// Asia teal, South Asia &amp; Pacific lavender), a colour key inside the
+// map itself, and larger numbered pins (r=10, 11px numerals, white ring)
+// that stay legible at 300px across. The extra height is paid for by
+// trimming 1-2px of padding and margins around the masthead, numbers bar,
+// lead, mid-section, stories and footer — no text or type size changes.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
